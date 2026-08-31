@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BioPass | DNA-Inspired Student Access</title>
+  <meta name="description" content="A DNA barcoding-inspired student entry and exit system." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="nav container">
+    <a class="brand" href="#top"><span class="brand-mark">⌬</span> BIO<span>PASS</span></a>
+    <nav><a href="#science">The science</a><a href="#workflow">Workflow</a><a href="#dashboard">Live demo</a></nav>
+    <a class="nav-cta" href="#dashboard">Run simulation <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> Biology project / access innovation</div>
+        <h1>One identity.<br><em>A unique sequence.</em></h1>
+        <p class="lede">BioPass translates the logic of DNA barcoding into a secure, fast and traceable student entry–exit experience.</p>
+        <div class="hero-actions"><a class="button primary" href="#science">Explore the science <span>↓</span></a><button class="button ghost" id="scanBtn"><span class="pulse-dot"></span> Begin a scan</button></div>
+        <div class="hero-stats"><div><strong>648</strong><span>unique identities</span></div><div><strong>0.8s</strong><span>average verification</span></div><div><strong>99.7%</strong><span>match confidence</span></div></div>
+      </div>
+      <div class="helix-stage" aria-label="Animated DNA helix visualization">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div id="helix" class="helix"></div>
+        <div class="scan-line"></div>
+        <div class="stage-label label-top"><span></span> COI REFERENCE REGION</div>
+        <div class="stage-label label-bottom"><b>ATGC</b> / IDENTITY DECODED</div>
+        <div class="scan-card"><div class="scan-icon">⌬</div><div><small>SCAN STATUS</small><strong id="scanStatus">READY TO IDENTIFY</strong></div></div>
+      </div>
+    </section>
+
+    <section class="ticker"><div class="ticker-track"><span>SPECIES IDENTIFICATION</span><b>✦</b><span>UNIQUE SIGNATURES</span><b>✦</b><span>SECURE ACCESS</span><b>✦</b><span>TRACEABLE MOVEMENT</span><b>✦</b><span>SPECIES IDENTIFICATION</span><b>✦</b><span>UNIQUE SIGNATURES</span><b>✦</b></div></section>
+
+    <section id="science" class="science container section">
+      <div class="section-intro"><div class="eyebrow"><i></i> The biological foundation</div><h2>Nature already solved<br>the identity problem.</h2></div>
+      <p>DNA barcoding identifies an organism using a short, standardized region of its genome. We borrow its elegant principle: a small, reliable sequence can tell an important story.</p>
+      <div class="comparison">
+        <article class="compare-card nature"><div class="card-top"><span class="card-num">01</span><span class="tag">IN NATURE</span></div><div class="micro-helix">A T G C A A G T C G</div><h3>DNA barcoding</h3><p>A short genetic marker, often from the mitochondrial <em>COI gene</em>, is compared with a reference library to identify a species.</p><ul><li><b>Sample</b> Tissue or environmental DNA</li><li><b>Barcode</b> Nucleotide sequence</li><li><b>Match</b> Species reference database</li></ul></article>
+        <div class="compare-arrow"><span>maps to</span><i>→</i></div>
+        <article class="compare-card system"><div class="card-top"><span class="card-num">02</span><span class="tag">IN BIOPASS</span></div><div class="micro-helix code">B P — 24 — 0 7 1 9</div><h3>Student barcoding</h3><p>A unique BioPass ID is read at an access point, then compared with the campus identity registry in real time.</p><ul><li><b>Sample</b> QR badge / biometric consent token</li><li><b>Barcode</b> Encrypted student identifier</li><li><b>Match</b> Secure campus registry</li></ul></article>
+      </div>
+      <div class="concept-note"><span>✦</span><p><b>The key idea:</b> both systems work by matching a compact signature against a trusted reference database.</p></div>
+    </section>
+
+    <section id="workflow" class="workflow section">
+      <div class="container"><div class="workflow-head"><div><div class="eyebrow light"><i></i> From signal to certainty</div><h2>How BioPass<br>makes a match.</h2></div><p>Each visit follows a simple identification pathway inspired by the scientific workflow behind DNA barcoding.</p></div>
+        <div class="flow-grid">
+          <article><span>01</span><div class="flow-icon">◉</div><h3>Capture</h3><p>Student presents their BioPass credential at an entry or exit point.</p></article>
+          <article><span>02</span><div class="flow-icon">⌁</div><h3>Encode</h3><p>The system reads the encrypted identity signature, like sequencing a barcode region.</p></article>
+          <article><span>03</span><div class="flow-icon">⌕</div><h3>Compare</h3><p>Signature is checked against the authorized campus reference library.</p></article>
+          <article><span>04</span><div class="flow-icon">✓</div><h3>Log &amp; allow</h3><p>A verified event is recorded, enabling informed and secure access.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits container section"><div class="section-intro"><div class="eyebrow"><i></i> Why it matters</div><h2>A smarter ecosystem<br>for campus life.</h2></div><div class="benefit-list"><article><span>01</span><h3>Rapid verification</h3><p>Less waiting at the gate. A digital identity is verified in seconds.</p></article><article><span>02</span><h3>Traceable records</h3><p>Clear entry and exit data supports attendance, safety and accountability.</p></article><article><span>03</span><h3>Privacy by design</h3><p>Only a protected reference ID is read—not a student’s personal biological data.</p></article></div></section>
+
+    <section id="dashboard" class="dashboard-wrap section"><div class="container dashboard"><div class="dash-top"><div><div class="eyebrow"><i></i> Simulated access point</div><h2>BioPass console</h2></div><div class="system-live"><span></span> SYSTEM ONLINE</div></div><div class="dash-grid"><div class="scanner"><div class="scanner-head"><span>IDENTITY READER / GATE A-03</span><span id="dashTime">09:42:16</span></div><div class="qr-zone"><div class="corner c1"></div><div class="corner c2"></div><div class="corner c3"></div><div class="corner c4"></div><div id="scanQr" class="mini-qr" aria-label="QR access badge"></div><div class="reader-line"></div><p id="readerText">SELECT A BIOPASS IDENTITY TO SCAN</p></div><button id="verifyBtn" class="verify-btn">Scan selected BioPass <span>→</span></button></div><div class="identity-card" id="identityCard"><div class="identity-empty"><div>⌬</div><p>Awaiting<br>identity signal</p></div><div class="identity-result"><div id="resultAvatar" class="avatar">AN</div><div class="result-name"><small>VERIFIED STUDENT</small><h3 id="resultName">Ananya Nair</h3><p id="resultMeta">Grade 12 · Section B</p></div><div class="match"><strong>99.7%</strong><span>match confidence</span></div><div class="sequence"><span>IDENTITY SIGNATURE</span><code id="resultId">BP-24-0719-A7C</code></div><div class="access"><span>✓</span> ENTRY GRANTED <small id="resultTime">09:42:18</small></div></div></div></div><div class="registry-head"><div><span>IDENTITY REGISTRY</span><b id="identityCount">3 ACTIVE</b></div><button id="addIdentityBtn" class="registry-add">+ Add identity</button></div><div id="identityList" class="identity-list"></div><div class="event-head"><span>RECENT ACTIVITY</span><span>ACCESS LOG</span></div><div id="log" class="log"><div><b class="green"></b><span>Rohan Mehta</span><code>BP-24-0543</code><em>ENTRY · 09:37</em></div><div><b class="amber"></b><span>Diya Shah</span><code>BP-24-0308</code><em>EXIT · 09:31</em></div><div><b class="green"></b><span>Kabir Singh</span><code>BP-24-0621</code><em>ENTRY · 09:26</em></div></div></div></div></section>
+    <div id="identityModal" class="modal" aria-hidden="true"><form id="identityForm" class="modal-card"><button type="button" class="modal-close" id="closeModal" aria-label="Close">×</button><div class="eyebrow"><i></i> New registry record</div><h3>Add a BioPass identity</h3><label>Student name<input id="studentName" required placeholder="e.g. Aarav Sharma" /></label><div class="form-row"><label>Grade<input id="studentGrade" required placeholder="e.g. Grade 11" /></label><label>Section<input id="studentSection" required placeholder="e.g. A" /></label></div><button class="modal-submit" type="submit">Create identity <span>→</span></button></form></div>
+  </main>
+  <footer class="container"><a class="brand" href="#top"><span class="brand-mark">⌬</span> BIO<span>PASS</span></a><p>A biology-inspired model for thoughtful campus access.</p><span>DNA BARCODED / HUMAN CENTERED</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
